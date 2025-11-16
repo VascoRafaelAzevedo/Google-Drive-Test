@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Vasco Teste API",
+    "phone_number": 999111222,
+    "personal_email": "vasco.r.azevedo@gmail.com",
+    "birthdate": "2004-02-11",
+    "isep_email": "41241241@isep.ipp.pt",
+    "nei_email": "NaN",
+    "year": "Alumni",
+    "department": "Informática",
+    "role": "Membro",
+    "linkedin": "NaN",
+    "github": "NaN",
+    "discord_id": "NaN",
+    "website": "NaN"
+  },
+  {
+    "name": "Martim Teste API2",
+    "phone_number": 999111222,
+    "personal_email": "martimmonteirohachi@gmail.com",
+    "birthdate": "2004-02-11",
+    "isep_email": "41241241@isep.ipp.pt",
+    "nei_email": "NaN",
+    "year": "Alumni",
+    "department": "Informática",
+    "role": "Membro",
+    "linkedin": "NaN",
+    "github": "NaN",
+    "discord_id": "NaN",
+    "website": "NaN"
+  }
+]

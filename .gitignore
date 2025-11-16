@@ -1,0 +1,28 @@
+# Ficheiros de configuração e API
+.env
+client_secret.json
+token.pickle
+
+# Ficheiros Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Ambientes virtuais
+venv/
+env/
+ENV/
+.venv
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
